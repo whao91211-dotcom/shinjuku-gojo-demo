@@ -1,0 +1,22 @@
+{
+  "name": "shinjuku-gojo-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "会赢的：新宿决战 — 五条悟第一人称手势体感 3D Demo",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.18",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
